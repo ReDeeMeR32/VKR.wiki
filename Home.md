@@ -5,6 +5,21 @@ Welcome to the VKR wiki!
 
 ![](http://www.plantuml.com/plantuml/png/fL8xKiCm4ErrYfrKKAJ8vm2fqcM6AtXiWJt45YCfFGa35Dm1A3X0-8W4J-8ph6x4awEP61eA2g_VldtxdloP69jekoZdmbmMrLMYav9ALQaqrwgKPFL2Yhp89AM5JkSHbzBcAZDYBiyjMKMwkCWjPOMMgIrK9PBKAard0qeCzVY97tiYShF8FVEQNxdnAzxpbkkUe8MHQM8aJQFY1TDhtl4MjU4tw8FI4MvXDGpNn1yjl_SF_fQuGO_14gvhRDJikhx3V_ZwEtRe7Vab-Hj_pmuP3Uz-1swxWQC_0ckqy8JR7kWTCTqp80fYXm3NBdnH46mWg75jVZxREBxf4D6U_JCOh0vvXrp8yK7wVJgP3awFUDZ18-1GGpSR7Fan-50ZBoQool37V0C0)
 
+
+1. Идентификатор прецедента: А3
+2. Название прецедента: Оформить заказ
+3. Контекст: Оформление заказа в книжном магазине
+4. Участники (actors) и цели (goals):
+
+
+
+| **Участник** | **Категория** | **Цель** |
+|---|---|---|
+| Работник | Основной | Формирование сведений о заказе |
+| ПО | Инструмент | Формирование набора данных о доставке |
+
+
+
 * Диаграмма последовательностей
 
 
