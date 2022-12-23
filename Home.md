@@ -28,11 +28,7 @@ Welcome to the VKR wiki!
 | **Участник** | **Действие** | **Ожидаемый результат** |
 |---|---|---|
 | Работник | Оформление заказа на отправку | Отправленный заказ |
-
-
-
-
-
+<pre>
 
 
 
@@ -42,7 +38,7 @@ Welcome to the VKR wiki!
 
 
 * Диаграмма последовательностей
-
+</pre>
 
 ![](http://www.plantuml.com/plantuml/png/dP8nJiD044NxFSKeFHUWGBdAnbu92sn7ksjedGIgq4035UG81cMLuCZc2dzkn4u04KENmfQj-V_D_wiTEw-jh_9BvIwoOggjpYalYp8vjsLkoDlAA9tuqX9MQF2AdkVei4LBsb7bZ5NHvBCac-h2qmXFwA8YSCqt27Zd6U45poDHNvk9IhNN4-rCLDwZmGODOHq_kcXRykrU9tCbQ3ev4nET4Xv54x4p15cFCB0HUX8MMc4YIEJiIdiZzYDGBNOo-AgYb1YZNtBz03wuHY_bEccm_yERr4RBYm7mDulubRmEmgmGiE45TdmNTpKy_mF3LgLcIFXE8ws4yC3BAEwn9gw7C7d-uzGXK8vdR8eqNe1F)
 
